@@ -1,1 +1,1 @@
-# Student Rating System
+# student-rating-system
